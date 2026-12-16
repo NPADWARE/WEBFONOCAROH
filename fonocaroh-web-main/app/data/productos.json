@@ -1,0 +1,248 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Parches de Kinesiotape Especializados",
+      "category": "therapy",
+      "price": 25000,
+      "originalPrice": 30000,
+      "description": "Cintas elásticas especializadas para apoyo en terapia orofacial y deglución",
+      "longDescription": "Material hipoalergénico y resistente al agua, diseñado específicamente para terapias fonoaudiológicas. Incluye diferentes tamaños y colores para diversas aplicaciones clínicas.",
+      "features": [
+        "Material hipoalergénico certificado",
+        "Resistente al agua y sudor",
+        "Adhesivo médico de larga duración",
+        "5 tamaños diferentes incluidos",
+        "Guía de aplicación profesional"
+      ],
+      "image": "https://placehold.co/300x200/f97316/ffffff?text=Kinesiotape",
+      "badge": "POPULAR",
+      "badgeColor": "green",
+      "inStock": true,
+      "stockQuantity": 50,
+      "rating": 4.8,
+      "reviewCount": 124
+    },
+    {
+      "id": 2,
+      "name": "Goteros Dosificadores Premium",
+      "category": "tools",
+      "price": 12500,
+      "originalPrice": 15000,
+      "description": "Set de goteros de precisión para administración controlada de líquidos",
+      "longDescription": "Herramientas profesionales para la administración precisa de líquidos en terapia de deglución. Set completo con diferentes volúmenes y colores identificatorios.",
+      "features": [
+        "Set de 8 goteros diferentes",
+        "Graduación precisa en ml",
+        "Colores codificados por volumen",
+        "Material libre de BPA",
+        "Fácil esterilización"
+      ],
+      "image": "https://placehold.co/300x200/ec4899/ffffff?text=Goteros",
+      "badge": null,
+      "inStock": true,
+      "stockQuantity": 75,
+      "rating": 4.6,
+      "reviewCount": 89
+    },
+    {
+      "id": 3,
+      "name": "Hisopos Bucales Estériles Pro",
+      "category": "oral",
+      "price": 8500,
+      "originalPrice": 10000,
+      "description": "Hisopos especializados para higiene e estimulación oral",
+      "longDescription": "Pack de hisopos bucales estériles diseñados para higiene oral profesional y estimulación en pacientes con necesidades especiales.",
+      "features": [
+        "100% estéril y seguro",
+        "Pack de 100 unidades",
+        "Cabezal suave y absorbente",
+        "Mango ergonómico",
+        "Empaque individual sellado"
+      ],
+      "image": "https://placehold.co/300x200/8b5cf6/ffffff?text=Hisopos",
+      "badge": "ESTÉRIL",
+      "badgeColor": "blue",
+      "inStock": true,
+      "stockQuantity": 120,
+      "rating": 4.9,
+      "reviewCount": 156
+    },
+    {
+      "id": 4,
+      "name": "Kit de Paletas Sensoriales",
+      "category": "oral",
+      "price": 35000,
+      "originalPrice": 42000,
+      "description": "Conjunto completo de paletas con diferentes texturas para estimulación",
+      "longDescription": "Set profesional de paletas con 15 texturas diferentes para rehabilitación orofacial y estimulación sensorial. Incluye guía de aplicación clínica.",
+      "features": [
+        "15 texturas diferentes",
+        "Material seguro y duradero",
+        "Guía clínica incluida",
+        "Tamaños ergonómicos",
+        "Fácil limpieza y desinfección"
+      ],
+      "image": "https://placehold.co/300x200/f59e0b/ffffff?text=Paletas",
+      "badge": "COMPLETO",
+      "badgeColor": "yellow",
+      "inStock": true,
+      "stockQuantity": 30,
+      "rating": 4.7,
+      "reviewCount": 67
+    },
+    {
+      "id": 5,
+      "name": "Masajeador Facial Vibratorio",
+      "category": "premium",
+      "price": 45000,
+      "originalPrice": 55000,
+      "description": "Dispositivo profesional para relajación muscular orofacial",
+      "longDescription": "Masajeador facial terapéutico con múltiples velocidades y cabezales intercambiables para tratamiento de tensión muscular orofacial.",
+      "features": [
+        "5 velocidades ajustables",
+        "3 cabezales intercambiables",
+        "Batería recargable USB-C",
+        "Diseño ergonómico profesional",
+        "2 años de garantía"
+      ],
+      "image": "https://placehold.co/300x200/ef4444/ffffff?text=Masajeador",
+      "badge": "PREMIUM",
+      "badgeColor": "purple",
+      "inStock": true,
+      "stockQuantity": 15,
+      "rating": 4.5,
+      "reviewCount": 43
+    },
+    {
+      "id": 6,
+      "name": "Ejercitadores Linguales Progresivos",
+      "category": "oral",
+      "price": 22000,
+      "originalPrice": 28000,
+      "description": "Set de ejercitadores para fortalecimiento de musculatura oral",
+      "longDescription": "Conjunto de dispositivos para ejercitación progresiva de lengua y labios, con diferentes niveles de resistencia para rehabilitación muscular.",
+      "features": [
+        "4 niveles de resistencia",
+        "Guía de ejercicios detallada",
+        "Material antimicrobiano",
+        "Diseño anatómico",
+        "Incluye cronómetro digital"
+      ],
+      "image": "https://placehold.co/300x200/10b981/ffffff?text=Ejercitadores",
+      "badge": "PROGRESIVO",
+      "badgeColor": "green",
+      "inStock": true,
+      "stockQuantity": 40,
+      "rating": 4.8,
+      "reviewCount": 92
+    },
+    {
+      "id": 7,
+      "name": "Kit Evaluación Pediátrica Completo",
+      "category": "pediatric",
+      "price": 58000,
+      "originalPrice": 70000,
+      "description": "Conjunto especializado para evaluación fonoaudiológica infantil",
+      "longDescription": "Kit completo para evaluación fonoaudiológica pediátrica, incluye materiales lúdicos, protocolos estandarizados y herramientas de registro.",
+      "features": [
+        "Materiales lúdicos seguros",
+        "Protocolos de evaluación",
+        "Tarjetas ilustradas",
+        "Manual de aplicación",
+        "Formularios de registro"
+      ],
+      "image": "https://placehold.co/300x200/f97316/ffffff?text=Kit+Pediatrico",
+      "badge": "COMPLETO",
+      "badgeColor": "orange",
+      "inStock": true,
+      "stockQuantity": 25,
+      "rating": 4.9,
+      "reviewCount": 78
+    },
+    {
+      "id": 8,
+      "name": "Espátulas Desechables Premium",
+      "category": "tools",
+      "price": 15000,
+      "originalPrice": 18000,
+      "description": "Espátulas de alta calidad para examinación oral",
+      "longDescription": "Pack de espátulas desechables de grado médico para examinación oral profesional. Material resistente y bordes suaves.",
+      "features": [
+        "Pack de 200 unidades",
+        "Material resistente premium",
+        "Bordes suaves redondeados",
+        "Empaque estéril individual",
+        "Biodegradables"
+      ],
+      "image": "https://placehold.co/300x200/6366f1/ffffff?text=Espatulas",
+      "badge": "ECO",
+      "badgeColor": "green",
+      "inStock": true,
+      "stockQuantity": 100,
+      "rating": 4.4,
+      "reviewCount": 145
+    },
+    {
+      "id": 9,
+      "name": "Termómetro Infrarrojo Profesional",
+      "category": "evaluation",
+      "price": 32000,
+      "originalPrice": 40000,
+      "description": "Termómetro sin contacto para uso clínico profesional",
+      "longDescription": "Termómetro infrarrojo de precisión médica para medición rápida y segura de temperatura corporal en entornos clínicos.",
+      "features": [
+        "Medición sin contacto",
+        "Precisión médica certificada",
+        "Pantalla LCD retroiluminada",
+        "Memoria de 50 lecturas",
+        "Alarma de fiebre configurable"
+      ],
+      "image": "https://placehold.co/300x200/dc2626/ffffff?text=Termometro",
+      "badge": "PROFESIONAL",
+      "badgeColor": "red",
+      "inStock": true,
+      "stockQuantity": 20,
+      "rating": 4.6,
+      "reviewCount": 67
+    },
+    {
+      "id": 10,
+      "name": "Kit de Estimulación Táctil",
+      "category": "therapy",
+      "price": 28000,
+      "originalPrice": 35000,
+      "description": "Conjunto de herramientas para estimulación sensorial táctil",
+      "longDescription": "Kit completo para terapia de estimulación táctil orofacial, incluye diferentes texturas, temperaturas y presiones para tratamiento sensorial.",
+      "features": [
+        "12 elementos diferentes",
+        "Variedad de texturas",
+        "Herramientas de presión",
+        "Elementos térmicos",
+        "Guía de protocolos"
+      ],
+      "image": "https://placehold.co/300x200/8b5cf6/ffffff?text=Estimulacion",
+      "badge": "SENSORIAL",
+      "badgeColor": "purple",
+      "inStock": true,
+      "stockQuantity": 35,
+      "rating": 4.7,
+      "reviewCount": 54
+    }
+  ],
+  "categories": [
+    { "id": "all", "name": "Todos", "icon": "=æ" },
+    { "id": "therapy", "name": "Terapéuticos", "icon": ">y" },
+    { "id": "oral", "name": "Orales", "icon": ">·" },
+    { "id": "tools", "name": "Herramientas", "icon": "='" },
+    { "id": "premium", "name": "Premium", "icon": "=Ž" },
+    { "id": "pediatric", "name": "Pediátricos", "icon": ">ø" },
+    { "id": "evaluation", "name": "Evaluación", "icon": "=Ë" }
+  ],
+  "discountRules": [
+    { "minItems": 5, "percentage": 20, "label": "Descuento Premium" },
+    { "minItems": 4, "percentage": 15, "label": "Descuento Avanzado" },
+    { "minItems": 3, "percentage": 10, "label": "Descuento Intermedio" },
+    { "minItems": 2, "percentage": 5, "label": "Descuento Básico" }
+  ]
+}

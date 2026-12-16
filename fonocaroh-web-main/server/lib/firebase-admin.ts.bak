@@ -1,0 +1,54 @@
+// Firebase Admin helpers
+// All firebase-admin imports are lazy via inline require() to avoid
+// Nitro/Rollup ESM path resolution issues on Windows
+
+let _app: any = null
+
+function _require(mod: string) {
+  // @ts-ignore - using require to avoid ESM issues on Windows
+  return globalThis.require ? globalThis.require(mod) : require(mod)
+}
+
+export function getAdminApp() {
+  if (_app) return _app
+
+  try {
+    const adminApp = _require('firebase-admin/app')
+
+    if (adminApp.getApps().length > 0) {
+      _app = adminApp.getApps()[0]
+      return _app
+    }
+
+    const config = useRuntimeConfig()
+
+    if (config.firebaseServiceAccount) {
+      const serviceAccount = JSON.parse(config.firebaseServiceAccount as string)
+      _app = adminApp.initializeApp({ credential: adminApp.cert(serviceAccount) })
+    } else {
+      _app = adminApp.initializeApp()
+    }
+
+    return _app
+  } catch (error: any) {
+    if (error.code === 'MODULE_NOT_FOUND' || error.code === 'ERR_MODULE_NOT_FOUND') {
+      console.warn('firebase-admin is not installed. Server-side Firebase operations unavailable.')
+      return null
+    }
+    throw error
+  }
+}
+
+export function getAdminFirestore() {
+  return _require('firebase-admin/firestore').getFirestore()
+}
+
+export function getFieldValue() {
+  return _require('firebase-admin/firestore').FieldValue
+}
+
+export function getAdminStorage() {
+  const app = getAdminApp()
+  if (!app) return null
+  return _require('firebase-admin/storage').getStorage()
+}

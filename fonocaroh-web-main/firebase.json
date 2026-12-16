@@ -1,0 +1,54 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": ".output/public",
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "function": "server"
+      }
+    ],
+    "headers": [
+      {
+        "source": "/img/**",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        ]
+      },
+      {
+        "source": "/_nuxt/**",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=86400, immutable" }
+        ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/formacion",
+        "destination": "/courses",
+        "type": 301
+      },
+      {
+        "source": "/arma-tu-cajita",
+        "destination": "/productos",
+        "type": 301
+      }
+    ]
+  },
+  "functions": [
+    {
+      "source": ".output/server",
+      "codebase": "default",
+      "runtime": "nodejs22"
+    }
+  ]
+}

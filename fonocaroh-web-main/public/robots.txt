@@ -1,0 +1,28 @@
+User-Agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /pago/
+Disallow: /laser-con-criterio
+Disallow: /laserterapia-clinica
+Disallow: /.nuxt/
+Disallow: /dist/
+
+# Sitemap
+Sitemap: https://fonocaroh.com/sitemap.xml
+
+# Crawl-delay for better performance
+Crawl-delay: 1
+
+# Block specific bots that might cause issues
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Disallow: /
+
+# Allow important resources
+Allow: /img/
+Allow: /css/
+Allow: /js/
+Allow: /_nuxt/

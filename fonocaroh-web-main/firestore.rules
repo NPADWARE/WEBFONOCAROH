@@ -1,0 +1,65 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // Admins: cada usuario solo puede leer su propio documento
+    match /admins/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Cursos: lectura pública, escritura solo admins
+    match /courses/{courseId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Eventos
+    match /events/{eventId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Productos
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Pedidos: el dueño puede leer los suyos, solo admins pueden leer todos y escribir
+    // (la creacion real de ordenes pasa por /api/checkout/create-order con firebase-admin,
+    // que no esta sujeto a estas reglas)
+    match /orders/{orderId} {
+      allow read: if request.auth != null &&
+        (resource.data.userId == request.auth.uid || isAdmin());
+      allow write: if isAdmin();
+    }
+
+    // Suscriptores newsletter: solo admins (el formulario publico usa Google Sheets, no esta coleccion)
+    match /subscribers/{subscriberId} {
+      allow read, write: if isAdmin();
+    }
+
+    // Enlaces del linktree publico: lectura publica, escritura solo admins
+    match /linktree-links/{linkId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Configuracion (incluye linktree-config): lectura publica, escritura solo admins
+    match /settings/{settingId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Bloquear todo lo demás por defecto
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

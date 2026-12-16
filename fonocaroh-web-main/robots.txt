@@ -1,0 +1,48 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://fonocaroh.com/sitemap.xml
+
+# High priority SEO pages - Explicitly allow for faster indexing
+Allow: /fotobiomodulacion
+Allow: /deglucion
+Allow: /courses/
+Allow: /curso-fonoaudiologia-neurorehabilitacion-chile
+Allow: /especializacion-disfagia-online
+Allow: /formacion
+Allow: /about
+Allow: /contact
+
+# Allow checkout (para Google Analytics) pero ocultar páginas sensibles
+Allow: /checkout
+Disallow: /checkout/success
+
+# Prevent crawling of sensitive pages
+Disallow: /admin/
+Disallow: /pago/exitoso
+Disallow: /pago/fallido
+Disallow: /pago/
+Disallow: /politica-reembolsos
+
+# Allow static assets but prevent indexing
+Allow: /_nuxt/*.js
+Allow: /_nuxt/*.css
+Disallow: /_nuxt/
+
+# Crawl delay for optimal performance (reducido para mejor crawling)
+Crawl-delay: 0.5
+
+# Specific instructions for Googlebot
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /pago/
+Crawl-delay: 0
+
+# Specific instructions for Bingbot
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /pago/
+Crawl-delay: 0

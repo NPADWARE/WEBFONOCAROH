@@ -1,0 +1,84 @@
+# Settings for Backend (on Cloud Run).
+runConfig:
+  minInstances: 0
+  maxInstances: 10
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 1024
+
+# Build settings - more memory for Nuxt build process
+buildConfig:
+  memoryMiB: 2048
+
+# Environment variables and secrets.
+env:
+  # === Node.js memory limit for build ===
+  - variable: NODE_OPTIONS
+    value: --max-old-space-size=1536
+    availability:
+      - BUILD
+
+  # === Variables publicas (no sensibles) ===
+  - variable: NUXT_PUBLIC_BASE_URL
+    value: https://fonocaroh.com
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NUXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+    value: fonocaroh-1d138.firebaseapp.com
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NUXT_PUBLIC_FIREBASE_PROJECT_ID
+    value: fonocaroh-1d138
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NUXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+    value: fonocaroh-1d138.firebasestorage.app
+    availability:
+      - BUILD
+      - RUNTIME
+
+  - variable: NUXT_WEBPAY_ENVIRONMENT
+    value: production
+    availability:
+      - RUNTIME
+
+  - variable: NUXT_PUBLIC_GTAG_ID
+    value: G-XXXXXXXXXX
+    availability:
+      - BUILD
+      - RUNTIME
+
+  # === Secrets (valores sensibles en Cloud Secret Manager) ===
+  - variable: NUXT_PUBLIC_FIREBASE_API_KEY
+    secret: FIREBASE_API_KEY
+
+  - variable: NUXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+    secret: FIREBASE_MESSAGING_SENDER_ID
+
+  - variable: NUXT_PUBLIC_FIREBASE_APP_ID
+    secret: FIREBASE_APP_ID
+
+  - variable: NUXT_PUBLIC_MP_PUBLIC_KEY
+    secret: MP_PUBLIC_KEY
+
+  - variable: NUXT_MP_ACCESS_TOKEN
+    secret: MP_ACCESS_TOKEN
+
+  # Webhook secret rotado el 2026-09-11 (nueva version en Secret Manager)
+  - variable: NUXT_MP_WEBHOOK_SECRET
+    secret: MP_WEBHOOK_SECRET
+
+  - variable: NUXT_FIREBASE_SERVICE_ACCOUNT
+    secret: FIREBASE_SERVICE_ACCOUNT
+
+  - variable: NUXT_RESEND_API_KEY
+    secret: RESEND_API_KEY
+
+  - variable: NUXT_RESEND_AUDIENCE_ID
+    secret: RESEND_AUDIENCE_ID
